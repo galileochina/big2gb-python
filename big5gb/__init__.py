@@ -1,7 +1,6 @@
 """Big5 <-> GB2312 file converter.
 
-A clean-room refactor of the conversion logic found in the historical
-``big2gb`` project (which in turn derives from Firebird BBS ``io.c``).
+The conversion tables and algorithm derive from classic Firebird BBS ``io.c``.
 
 The public API is deliberately small:
 

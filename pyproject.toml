@@ -30,7 +30,7 @@ test = ["pytest>=7"]
 big5gb-convert = "big5gb.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/galileochina/big2gb"
+Homepage = "https://github.com/galileochina/big2gb-python"
 
 [tool.setuptools]
 packages = ["big5gb"]

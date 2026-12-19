@@ -3,12 +3,10 @@
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/)
 
 Convert Chinese text files between **Big5** and **GB2312** encodings using the
-classic Firebird BBS mapping tables. This is a clean-room refactor of the
-`convert.py` script in the historical [`big2gb`](https://github.com/galileochina/big2gb)
-project.
+classic Firebird BBS mapping tables.
 
 A C implementation with the same CLI and behaviour lives in the sibling
-[`big2gb-c`](../big2gb-c) project.
+[`big2gb-c`](https://github.com/galileochina/big2gb-c) project.
 
 ## Features
 
