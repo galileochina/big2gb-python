@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "big5gb-converter"
+version = "1.0.0"
+description = "Convert Chinese text files between Big5 and GB2312 using the Firebird BBS mapping tables"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "GPL-2.0-or-later" }
+authors = [{ name = "Galileo" }]
+keywords = ["big5", "gb2312", "encoding", "converter", "chinese"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: GNU General Public License v2 or later (GPLv2+)",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Text Processing",
+    "Topic :: Utilities",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+big5gb-convert = "big5gb.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/galileochina/big2gb"
+
+[tool.setuptools]
+packages = ["big5gb"]
+
+[tool.setuptools.package-data]
+big5gb = []
+
+[tool.setuptools.data-files]
+"share/big5gb-converter/etc" = ["etc/b2g_table", "etc/g2b_table"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
