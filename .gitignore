@@ -12,4 +12,6 @@ copy_log.txt
 tests/.tmp/
 .DS_Store
 
+# archives are tracked only under tests/fixtures/
 *.tar.gz
+!tests/fixtures/*.tar.gz

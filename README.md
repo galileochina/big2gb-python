@@ -88,6 +88,12 @@ big2gb-python/
 │   ├── b2g_table         # Big5 -> GB2312 pairs  (27946 bytes)
 │   └── g2b_table         # GB2312 -> Big5 pairs  (15228 bytes)
 ├── tests/
+│   ├── fixtures/
+│   │   ├── FB30LiteBIG5.tar.gz   # BBS site snapshot in Big5
+│   │   └── FB30LiteGB.tar.gz     # same site in GB2312
+│   ├── test_codec.py
+│   ├── test_cli.py
+│   └── test_fixtures.py          # archive-based integration tests
 └── pyproject.toml
 ```
 
@@ -105,6 +111,11 @@ so a round-trip is not guaranteed for every possible byte pair.
 python3 -m pip install -e '.[test]'
 python3 -m pytest -q
 ```
+
+The `tests/fixtures/` archives are a real Firebird BBS site archived twice,
+once in Big5 and once in GB2312. The integration tests convert a file from the
+Big5 archive and assert it matches the corresponding file in the GB archive
+byte for byte.
 
 ## License
 
