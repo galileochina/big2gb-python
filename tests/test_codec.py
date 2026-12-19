@@ -68,7 +68,7 @@ def test_convert_bytes_dispatch(tables):
 
 
 def test_matches_original_reference_on_random_data(tables):
-    """The refactor must reproduce the historical Big5->GB logic byte for byte."""
+    """The converter must reproduce Big5->GB logic byte for byte."""
     import random
 
     def reference(data: bytes) -> bytes:

@@ -35,10 +35,9 @@ _ALLOWED_CONTROL = frozenset((8, 9, 10, 12, 13))  # backspace, tab, LF, FF, CR
 def is_text_file(path: str | os.PathLike[str], sample_size: int = TEXT_SAMPLE_SIZE) -> bool:
     """Heuristically detect whether *path* contains text.
 
-    Unlike the historical ``is_text_file`` (whose threshold was effectively
-    always true), this rejects files containing NUL bytes or with a high
-    proportion of control characters.  High bytes (0x80-0xFF) are considered
-    printable because Big5/GB2312 text is entirely made of them.
+    This rejects files containing NUL bytes or with a high proportion of
+    control characters.  High bytes (0x80-0xFF) are considered printable
+    because Big5/GB2312 text is entirely made of them.
     """
     with open(path, "rb") as fh:
         sample = fh.read(sample_size)

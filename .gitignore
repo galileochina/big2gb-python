@@ -11,3 +11,5 @@ copy_log.txt
 *.log
 tests/.tmp/
 .DS_Store
+
+*.tar.gz

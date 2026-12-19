@@ -21,7 +21,7 @@ BIG5_TO_GB = "big5-to-gb"
 GB_TO_BIG5 = "gb-to-big5"
 DIRECTIONS = (BIG5_TO_GB, GB_TO_BIG5)
 
-# Valid lead/trail byte ranges, kept identical to the historical code.
+# Valid lead/trail byte ranges used by the mapping tables.
 BIG5_LEAD = (0xA1, 0xF9)
 BIG5_TRAIL = ((0x40, 0x7E), (0xA1, 0xFE))
 GB_LEAD = ((0xA1, 0xA9), (0xB0, 0xF7))
@@ -95,7 +95,7 @@ def bytes_to_big5(data: bytes, tables: ConversionTables) -> bytes:
 
         ch2 = data[i + 1]
         if not (GB_TRAIL[0] <= ch2 <= GB_TRAIL[1]):
-            # Preserve both bytes (the historical Python version dropped ch1).
+            # Preserve both bytes when the trail byte is invalid.
             out.append(ch1)
             out.append(ch2)
             i += 2

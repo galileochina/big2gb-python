@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Launcher for the Big5 <-> GB2312 converter.
 
-Run ``python3 convert.py --help`` for usage.  This thin wrapper keeps the
-historical entry-point name while the implementation lives in ``big5gb/``.
+Run ``python3 convert.py --help`` for usage.  This thin wrapper delegates to
+the implementation that lives in ``big5gb/``.
 """
 
 import sys
